@@ -1,2 +1,2 @@
-# Issues
-1. rgba(x,x,x,x) does not work
+# Note
+1. rgba(x,x,x,x) is incorrectly compiled in the CSS File
