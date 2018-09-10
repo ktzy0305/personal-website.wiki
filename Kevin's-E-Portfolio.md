@@ -1,2 +1,2 @@
 # Note
-1. rgba(x,x,x,x) is incorrectly compiled in the CSS File
+1. This e-portfolio page is still trash to be honest
